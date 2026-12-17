@@ -1,210 +1,245 @@
 {
-  "base_url": "https://jonathanbbiles.github.io/appstore-assets/site",
-  "apps": {
-    "renocalc": {
-      "icon": "https://jonathanbbiles.github.io/appstore-assets/site/renocalc/icon-1024.png",
-      "shots": [
-        {
-          "file": "01-iphone-69-01-plan-before-you-spend.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/renocalc/shots/01-iphone-69-01-plan-before-you-spend.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "02-iphone-69-02-know-what-to-buy.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/renocalc/shots/02-iphone-69-02-know-what-to-buy.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "03-iphone-69-03-a-budget-with-real-costs.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/renocalc/shots/03-iphone-69-03-a-budget-with-real-costs.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "04-iphone-69-04-compare-quotes.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/renocalc/shots/04-iphone-69-04-compare-quotes.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "05-iphone-69-05-every-project-in-one-place.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/renocalc/shots/05-iphone-69-05-every-project-in-one-place.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "06-iphone-69-06-one-purchase-no-subscription.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/renocalc/shots/06-iphone-69-06-one-purchase-no-subscription.png",
-          "pixels": "1290x2796"
-        }
-      ]
+ "base_url": "https://jonathanbbiles.github.io/appstore-assets/site",
+ "apps": {
+  "renocalc": {
+   "icon": "https://jonathanbbiles.github.io/appstore-assets/site/renocalc/icon-1024.png",
+   "shots": [
+    {
+     "file": "01-iphone-69-01-plan-before-you-spend.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/renocalc/shots/01-iphone-69-01-plan-before-you-spend.png",
+     "pixels": "1290x2796"
     },
-    "closer": {
-      "icon": "https://jonathanbbiles.github.io/appstore-assets/site/closer/icon-1024.png",
-      "shots": [
-        {
-          "file": "01-iphone-69-01-pick-a-mood.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/closer/shots/01-iphone-69-01-pick-a-mood.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "02-iphone-69-02-one-card-at-a-time.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/closer/shots/02-iphone-69-02-one-card-at-a-time.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "03-iphone-69-03-seven-decks.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/closer/shots/03-iphone-69-03-seven-decks.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "04-iphone-69-04-go-deeper.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/closer/shots/04-iphone-69-04-go-deeper.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "05-iphone-69-05-save-the-good-ones.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/closer/shots/05-iphone-69-05-save-the-good-ones.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "06-iphone-69-06-one-purchase-no-subscription.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/closer/shots/06-iphone-69-06-one-purchase-no-subscription.png",
-          "pixels": "1290x2796"
-        }
-      ]
+    {
+     "file": "02-iphone-69-02-know-what-to-buy.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/renocalc/shots/02-iphone-69-02-know-what-to-buy.png",
+     "pixels": "1290x2796"
     },
-    "nextdue": {
-      "icon": "https://jonathanbbiles.github.io/appstore-assets/site/nextdue/icon-1024.png",
-      "shots": [
-        {
-          "file": "01-iphone-69-01-whats-due.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/nextdue/shots/01-iphone-69-01-whats-due.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "02-iphone-69-02-no-bank-login.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/nextdue/shots/02-iphone-69-02-no-bank-login.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "03-iphone-69-03-reminders.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/nextdue/shots/03-iphone-69-03-reminders.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "04-iphone-69-04-where-it-goes.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/nextdue/shots/04-iphone-69-04-where-it-goes.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "05-iphone-69-05-the-year-ahead.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/nextdue/shots/05-iphone-69-05-the-year-ahead.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "06-iphone-69-06-one-purchase.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/nextdue/shots/06-iphone-69-06-one-purchase.png",
-          "pixels": "1290x2796"
-        }
-      ]
+    {
+     "file": "03-iphone-69-03-a-budget-with-real-costs.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/renocalc/shots/03-iphone-69-03-a-budget-with-real-costs.png",
+     "pixels": "1290x2796"
     },
-    "scamcheck": {
-      "icon": "https://jonathanbbiles.github.io/appstore-assets/site/scamcheck/icon-1024.png",
-      "shots": [
-        {
-          "file": "01-iphone-69-01-is-this-a-scam.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/scamcheck/shots/01-iphone-69-01-is-this-a-scam.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "02-iphone-69-02-red-flags-found.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/scamcheck/shots/02-iphone-69-02-red-flags-found.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "03-iphone-69-03-know-what-to-do.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/scamcheck/shots/03-iphone-69-03-know-what-to-do.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "04-iphone-69-04-stays-on-your-device.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/scamcheck/shots/04-iphone-69-04-stays-on-your-device.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "05-iphone-69-05-it-wont-pretend.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/scamcheck/shots/05-iphone-69-05-it-wont-pretend.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "06-iphone-69-06-learn-the-patterns.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/scamcheck/shots/06-iphone-69-06-learn-the-patterns.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "07-iphone-69-07-one-purchase.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/scamcheck/shots/07-iphone-69-07-one-purchase.png",
-          "pixels": "1290x2796"
-        }
-      ]
+    {
+     "file": "04-iphone-69-04-compare-quotes.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/renocalc/shots/04-iphone-69-04-compare-quotes.png",
+     "pixels": "1290x2796"
     },
-    "zenith": {
-      "icon": "https://jonathanbbiles.github.io/appstore-assets/site/zenith/icon-1024.png",
-      "shots": [
-        {
-          "file": "01-iphone-69-01-tick-it-off-from-the-home-screen.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/zenith/shots/01-iphone-69-01-tick-it-off-from-the-home-screen.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "02-iphone-69-02-today-at-a-glance.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/zenith/shots/02-iphone-69-02-today-at-a-glance.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "03-iphone-69-03-every-widget-size.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/zenith/shots/03-iphone-69-03-every-widget-size.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "04-iphone-69-04-add-one-in-seconds.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/zenith/shots/04-iphone-69-04-add-one-in-seconds.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "05-iphone-69-05-free-stays-free.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/zenith/shots/05-iphone-69-05-free-stays-free.png",
-          "pixels": "1290x2796"
-        }
-      ]
+    {
+     "file": "05-iphone-69-05-every-project-in-one-place.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/renocalc/shots/05-iphone-69-05-every-project-in-one-place.png",
+     "pixels": "1290x2796"
     },
-    "focusloop": {
-      "icon": "https://jonathanbbiles.github.io/appstore-assets/site/focusloop/icon-1024.png",
-      "shots": [
-        {
-          "file": "01-iphone-69-01-start-from-the-home-screen.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/focusloop/shots/01-iphone-69-01-start-from-the-home-screen.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "02-iphone-69-02-no-timer-runs-in-the-background.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/focusloop/shots/02-iphone-69-02-no-timer-runs-in-the-background.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "03-iphone-69-03-the-break-ends-itself.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/focusloop/shots/03-iphone-69-03-the-break-ends-itself.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "04-iphone-69-04-your-rounds-day-by-day.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/focusloop/shots/04-iphone-69-04-your-rounds-day-by-day.png",
-          "pixels": "1290x2796"
-        },
-        {
-          "file": "05-iphone-69-05-the-timer-is-free.png",
-          "url": "https://jonathanbbiles.github.io/appstore-assets/site/focusloop/shots/05-iphone-69-05-the-timer-is-free.png",
-          "pixels": "1290x2796"
-        }
-      ]
+    {
+     "file": "06-iphone-69-06-one-purchase-no-subscription.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/renocalc/shots/06-iphone-69-06-one-purchase-no-subscription.png",
+     "pixels": "1290x2796"
     }
+   ]
+  },
+  "closer": {
+   "icon": "https://jonathanbbiles.github.io/appstore-assets/site/closer/icon-1024.png",
+   "shots": [
+    {
+     "file": "01-iphone-69-01-pick-a-mood.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/closer/shots/01-iphone-69-01-pick-a-mood.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "02-iphone-69-02-one-card-at-a-time.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/closer/shots/02-iphone-69-02-one-card-at-a-time.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "03-iphone-69-03-seven-decks.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/closer/shots/03-iphone-69-03-seven-decks.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "04-iphone-69-04-go-deeper.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/closer/shots/04-iphone-69-04-go-deeper.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "05-iphone-69-05-save-the-good-ones.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/closer/shots/05-iphone-69-05-save-the-good-ones.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "06-iphone-69-06-one-purchase-no-subscription.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/closer/shots/06-iphone-69-06-one-purchase-no-subscription.png",
+     "pixels": "1290x2796"
+    }
+   ]
+  },
+  "nextdue": {
+   "icon": "https://jonathanbbiles.github.io/appstore-assets/site/nextdue/icon-1024.png",
+   "shots": [
+    {
+     "file": "01-iphone-69-01-whats-due.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/nextdue/shots/01-iphone-69-01-whats-due.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "02-iphone-69-02-no-bank-login.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/nextdue/shots/02-iphone-69-02-no-bank-login.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "03-iphone-69-03-reminders.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/nextdue/shots/03-iphone-69-03-reminders.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "04-iphone-69-04-where-it-goes.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/nextdue/shots/04-iphone-69-04-where-it-goes.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "05-iphone-69-05-the-year-ahead.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/nextdue/shots/05-iphone-69-05-the-year-ahead.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "06-iphone-69-06-one-purchase.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/nextdue/shots/06-iphone-69-06-one-purchase.png",
+     "pixels": "1290x2796"
+    }
+   ]
+  },
+  "scamcheck": {
+   "icon": "https://jonathanbbiles.github.io/appstore-assets/site/scamcheck/icon-1024.png",
+   "shots": [
+    {
+     "file": "01-iphone-69-01-is-this-a-scam.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/scamcheck/shots/01-iphone-69-01-is-this-a-scam.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "02-iphone-69-02-red-flags-found.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/scamcheck/shots/02-iphone-69-02-red-flags-found.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "03-iphone-69-03-know-what-to-do.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/scamcheck/shots/03-iphone-69-03-know-what-to-do.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "04-iphone-69-04-stays-on-your-device.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/scamcheck/shots/04-iphone-69-04-stays-on-your-device.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "05-iphone-69-05-it-wont-pretend.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/scamcheck/shots/05-iphone-69-05-it-wont-pretend.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "06-iphone-69-06-learn-the-patterns.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/scamcheck/shots/06-iphone-69-06-learn-the-patterns.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "07-iphone-69-07-one-purchase.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/scamcheck/shots/07-iphone-69-07-one-purchase.png",
+     "pixels": "1290x2796"
+    }
+   ]
+  },
+  "zenith": {
+   "icon": "https://jonathanbbiles.github.io/appstore-assets/site/zenith/icon-1024.png",
+   "shots": [
+    {
+     "file": "01-iphone-69-01-tick-it-off-from-the-home-screen.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/zenith/shots/01-iphone-69-01-tick-it-off-from-the-home-screen.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "02-iphone-69-02-today-at-a-glance.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/zenith/shots/02-iphone-69-02-today-at-a-glance.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "03-iphone-69-03-every-widget-size.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/zenith/shots/03-iphone-69-03-every-widget-size.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "04-iphone-69-04-add-one-in-seconds.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/zenith/shots/04-iphone-69-04-add-one-in-seconds.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "05-iphone-69-05-free-stays-free.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/zenith/shots/05-iphone-69-05-free-stays-free.png",
+     "pixels": "1290x2796"
+    }
+   ]
+  },
+  "focusloop": {
+   "icon": "https://jonathanbbiles.github.io/appstore-assets/site/focusloop/icon-1024.png",
+   "shots": [
+    {
+     "file": "01-iphone-69-01-start-from-the-home-screen.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/focusloop/shots/01-iphone-69-01-start-from-the-home-screen.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "02-iphone-69-02-no-timer-runs-in-the-background.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/focusloop/shots/02-iphone-69-02-no-timer-runs-in-the-background.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "03-iphone-69-03-the-break-ends-itself.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/focusloop/shots/03-iphone-69-03-the-break-ends-itself.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "04-iphone-69-04-your-rounds-day-by-day.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/focusloop/shots/04-iphone-69-04-your-rounds-day-by-day.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "05-iphone-69-05-the-timer-is-free.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/focusloop/shots/05-iphone-69-05-the-timer-is-free.png",
+     "pixels": "1290x2796"
+    }
+   ]
+  },
+  "sawlog": {
+   "icon": "https://jonathanbbiles.github.io/appstore-assets/site/sawlog/icon-1024.png",
+   "shots": [
+    {
+     "file": "01-iphone-69-01-how-much-wood.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/sawlog/shots/01-iphone-69-01-how-much-wood.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "02-iphone-69-02-when-the-sawing-starts.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/sawlog/shots/02-iphone-69-02-when-the-sawing-starts.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "03-iphone-69-03-loudest-snores.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/sawlog/shots/03-iphone-69-03-loudest-snores.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "04-iphone-69-04-listens-all-night.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/sawlog/shots/04-iphone-69-04-listens-all-night.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "05-iphone-69-05-drop-in-a-recording.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/sawlog/shots/05-iphone-69-05-drop-in-a-recording.png",
+     "pixels": "1290x2796"
+    },
+    {
+     "file": "06-iphone-69-06-your-rules.png",
+     "url": "https://jonathanbbiles.github.io/appstore-assets/site/sawlog/shots/06-iphone-69-06-your-rules.png",
+     "pixels": "1290x2796"
+    }
+   ]
   }
+ }
 }

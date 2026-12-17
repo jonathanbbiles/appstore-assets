@@ -1,0 +1,89 @@
+{
+ "app": "sawlog",
+ "files": [
+  {
+   "file": "sawlog/iphone65/01-how-much-wood.png",
+   "url": "https://jonathanbbiles.github.io/appstore-assets/sawlog/iphone65/01-how-much-wood.png",
+   "pixels": "1242x2688",
+   "bytes": 538900,
+   "md5": "f189a927b9db1f273d2818e7fafe025a"
+  },
+  {
+   "file": "sawlog/iphone65/02-when-the-sawing-starts.png",
+   "url": "https://jonathanbbiles.github.io/appstore-assets/sawlog/iphone65/02-when-the-sawing-starts.png",
+   "pixels": "1242x2688",
+   "bytes": 510850,
+   "md5": "c9cf90e37765526c7a3300dc9e6f2d05"
+  },
+  {
+   "file": "sawlog/iphone65/03-loudest-snores.png",
+   "url": "https://jonathanbbiles.github.io/appstore-assets/sawlog/iphone65/03-loudest-snores.png",
+   "pixels": "1242x2688",
+   "bytes": 532195,
+   "md5": "64225ca9dbff6f0c240f47e1e24cc37f"
+  },
+  {
+   "file": "sawlog/iphone65/04-listens-all-night.png",
+   "url": "https://jonathanbbiles.github.io/appstore-assets/sawlog/iphone65/04-listens-all-night.png",
+   "pixels": "1242x2688",
+   "bytes": 525230,
+   "md5": "96d832969a57cb2081fa5d4dbc4c61e5"
+  },
+  {
+   "file": "sawlog/iphone65/05-drop-in-a-recording.png",
+   "url": "https://jonathanbbiles.github.io/appstore-assets/sawlog/iphone65/05-drop-in-a-recording.png",
+   "pixels": "1242x2688",
+   "bytes": 523707,
+   "md5": "0a746368014499a8dea3c31db96d03d1"
+  },
+  {
+   "file": "sawlog/iphone65/06-your-rules.png",
+   "url": "https://jonathanbbiles.github.io/appstore-assets/sawlog/iphone65/06-your-rules.png",
+   "pixels": "1242x2688",
+   "bytes": 536277,
+   "md5": "a56d9bd5ee8dc4c691d5dcd8235f576b"
+  },
+  {
+   "file": "sawlog/iphone69/01-how-much-wood.png",
+   "url": "https://jonathanbbiles.github.io/appstore-assets/sawlog/iphone69/01-how-much-wood.png",
+   "pixels": "1290x2796",
+   "bytes": 555952,
+   "md5": "2cd429f1b807af10d607b551badb8800"
+  },
+  {
+   "file": "sawlog/iphone69/02-when-the-sawing-starts.png",
+   "url": "https://jonathanbbiles.github.io/appstore-assets/sawlog/iphone69/02-when-the-sawing-starts.png",
+   "pixels": "1290x2796",
+   "bytes": 527371,
+   "md5": "f6434d8365eb65228562985e573c1358"
+  },
+  {
+   "file": "sawlog/iphone69/03-loudest-snores.png",
+   "url": "https://jonathanbbiles.github.io/appstore-assets/sawlog/iphone69/03-loudest-snores.png",
+   "pixels": "1290x2796",
+   "bytes": 550876,
+   "md5": "30a8a0c76c7707ea068232185ed43b48"
+  },
+  {
+   "file": "sawlog/iphone69/04-listens-all-night.png",
+   "url": "https://jonathanbbiles.github.io/appstore-assets/sawlog/iphone69/04-listens-all-night.png",
+   "pixels": "1290x2796",
+   "bytes": 533429,
+   "md5": "99598382e4e98fa46759881336368bfa"
+  },
+  {
+   "file": "sawlog/iphone69/05-drop-in-a-recording.png",
+   "url": "https://jonathanbbiles.github.io/appstore-assets/sawlog/iphone69/05-drop-in-a-recording.png",
+   "pixels": "1290x2796",
+   "bytes": 541393,
+   "md5": "de357dbefb13fadefcc8c41e11cdaa22"
+  },
+  {
+   "file": "sawlog/iphone69/06-your-rules.png",
+   "url": "https://jonathanbbiles.github.io/appstore-assets/sawlog/iphone69/06-your-rules.png",
+   "pixels": "1290x2796",
+   "bytes": 551887,
+   "md5": "268f649aa01515e908f7a1c286e0ea96"
+  }
+ ]
+}
